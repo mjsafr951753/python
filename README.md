@@ -9,4 +9,6 @@ ejercicio de python
 6. Cuando tengas algo interesante revisa las diferencias entre commits con git diff
 7. Volvemos a la pola principal cuando acabamos
 8. Incorporamos los cambios con git merge desenvolvemento
-
+9. Incorporamos los cambios con git merge desenvolvemento
+10. Subimos a GitHub el trabajo con git push
+Y ya estaria listo
